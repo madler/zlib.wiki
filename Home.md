@@ -26,7 +26,7 @@ export LDFLAGS=-static
 
 ## How to Build into Your CMake project
 
-You are building from sources with CMake:
+If you are building from zlib sources with CMake:
 ```cmake
 project(myproject)
 
@@ -37,7 +37,7 @@ add_executable(myproject myproject.c)
 target_link_libraries(myproject PRIVATE zlibstatic) # Or "zlib" depending on whether or not you want the shared/static library
 ```
 
-If you are using system zlib libraries:
+If you are using system libraries:
 ```cmake
 project(myproject)
 
